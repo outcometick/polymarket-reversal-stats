@@ -42,14 +42,14 @@
 <text class="t2" x="509.3" y="334" text-anchor="middle">2026-11-23</text>
 <text class="t2" x="545.6" y="334" text-anchor="middle">2026-11-30</text>
 <text class="t2" x="581.9" y="334" text-anchor="middle">2026-12-07</text>
-<path class="s1" d="M74.1,113.3 L110.4,109.3 L146.7,113.2 L182.9,124.7 L219.2,116.9 L255.5,118.0 L291.7,113.5 L328.0,118.6 L364.3,112.5 L400.5,109.5 L436.8,124.3 L473.1,129.5 L509.3,124.3 L545.6,116.1 L581.9,106.9" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s1" cx="581.9" cy="106.9" r="4" stroke="none"/>
-<text class="t1" x="591.9" y="110.9">90%</text>
-<path class="s2" d="M74.1,221.8 L110.4,215.0 L146.7,212.9 L182.9,227.1 L219.2,216.0 L255.5,218.9 L291.7,223.4 L328.0,224.6 L364.3,217.7 L400.5,217.4 L436.8,217.9 L473.1,224.3 L509.3,230.2 L545.6,227.5 L581.9,213.3" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s2" cx="581.9" cy="213.3" r="4" stroke="none"/>
-<text class="t1" x="591.9" y="217.3">95%</text>
-<path class="s3" d="M74.1,307.0 L110.4,312.6 L146.7,306.8 L182.9,316.0 L219.2,305.1 L255.5,311.0 L291.7,297.3 L328.0,305.5 L364.3,304.5 L400.5,303.6 L436.8,306.1 L473.1,310.5 L509.3,313.0 L545.6,314.3 L581.9,310.8" fill="none" stroke-width="2" stroke-linejoin="round"/>
-<circle class="s3" cx="581.9" cy="310.8" r="4" stroke="none"/>
-<text class="t1" x="591.9" y="314.8">99%</text>
+<path class="s1" d="M74.1,113.3 L110.4,109.3 L146.7,113.2 L182.9,124.7 L219.2,116.9 L255.5,118.0 L291.7,113.5 L328.0,118.6 L364.3,112.5 L400.5,109.5 L436.8,124.3 L473.1,129.5 L509.3,124.3 L545.6,116.1 L581.9,109.2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s1" cx="581.9" cy="109.2" r="4" stroke="none"/>
+<text class="t1" x="591.9" y="113.2">90%</text>
+<path class="s2" d="M74.1,221.8 L110.4,215.0 L146.7,212.9 L182.9,227.1 L219.2,216.0 L255.5,218.9 L291.7,223.4 L328.0,224.6 L364.3,217.7 L400.5,217.4 L436.8,217.9 L473.1,224.3 L509.3,230.2 L545.6,227.5 L581.9,215.2" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s2" cx="581.9" cy="215.2" r="4" stroke="none"/>
+<text class="t1" x="591.9" y="219.2">95%</text>
+<path class="s3" d="M74.1,307.0 L110.4,312.6 L146.7,306.8 L182.9,316.0 L219.2,305.1 L255.5,311.0 L291.7,297.3 L328.0,305.5 L364.3,304.5 L400.5,303.6 L436.8,306.1 L473.1,310.5 L509.3,313.0 L545.6,314.3 L581.9,308.7" fill="none" stroke-width="2" stroke-linejoin="round"/>
+<circle class="s3" cx="581.9" cy="308.7" r="4" stroke="none"/>
+<text class="t1" x="591.9" y="312.7">99%</text>
 <text class="t2" x="56" y="352">week starting (Monday, UTC) · all assets · mid price</text>
 </svg>
