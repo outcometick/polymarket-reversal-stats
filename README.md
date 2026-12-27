@@ -1,20 +1,20 @@
 # Polymarket 5-minute Up/Down: how often does a 90–99% favourite lose?
 
-[中文](README.zh-CN.md) · Data: [outcometick](https://outcometick.com?utm_source=github&utm_medium=readme&utm_campaign=reversal-stats) · Sister repo: [Predict.fun reversal stats](https://github.com/outcometick/predict-fun-reversal-stats)
+[中文](README.zh-CN.md) · Data: [outcometick](https://outcometick.com?utm_source=github&utm_medium=readme&utm_campaign=reversal-stats) · Sister repos: [Predict.fun (5m)](https://github.com/outcometick/predict-fun-reversal-stats), [Kalshi (15m)](https://github.com/outcometick/kalshi-reversal-stats)
 
 In Polymarket's 5-minute crypto Up/Down markets, once one side's price first reaches 90%, 93%, 95%, 98% or 99%, how often does that side still lose at the close? This repository answers that from tick-level order-book data and **updates itself every day**.
 
-**Coverage:** 2026-09-02 → 2026-12-24 (UTC), 114 days, 229,578 settled 5-minute markets across BTC, BNB, DOGE, ETH, HYPE, SOL, XRP. Last updated 2026-12-24.
+**Coverage:** 2026-09-02 → 2026-12-25 (UTC), 115 days, 231,594 settled 5-minute markets across BTC, BNB, DOGE, ETH, HYPE, SOL, XRP. Last updated 2026-12-25.
 
 ## Headline — all assets, mid price
 
 | favourite first reached | rounds that got there | favourite lost | reversal rate | 95% interval | avg price at trigger | win rate − price |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 90% | 227,315 | 20,800 | 9.15% | 9.03% – 9.27% | 0.9028 | 0.56 pp |
-| 93% | 226,242 | 14,343 | 6.34% | 6.24% – 6.44% | 0.9317 | 0.49 pp |
-| 95% | 224,224 | 9,762 | 4.35% | 4.27% – 4.44% | 0.9514 | 0.51 pp |
-| 98% | 200,014 | 3,073 | 1.54% | 1.48% – 1.59% | 0.9809 | 0.38 pp |
-| 99% | 34,045 | 121 | 0.35% | 0.30% – 0.42% | 0.9938 | 0.27 pp |
+| 90% | 229,330 | 21,001 | 9.16% | 9.04% – 9.28% | 0.9028 | 0.56 pp |
+| 93% | 228,255 | 14,471 | 6.34% | 6.24% – 6.44% | 0.9317 | 0.49 pp |
+| 95% | 226,231 | 9,844 | 4.35% | 4.27% – 4.44% | 0.9514 | 0.51 pp |
+| 98% | 201,990 | 3,100 | 1.53% | 1.48% – 1.59% | 0.9809 | 0.38 pp |
+| 99% | 35,622 | 126 | 0.35% | 0.30% – 0.42% | 0.9937 | 0.27 pp |
 
 ![realised vs implied reversal rate](charts/calibration.svg)
 
@@ -24,24 +24,24 @@ In Polymarket's 5-minute crypto Up/Down markets, once one side's price first rea
 
 | asset | 90% | 93% | 95% | 98% | 99% | rounds at 95% |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **all** | 9.15% | 6.34% | 4.35% | 1.54% | 0.35% | 224,224 |
-| BTC | 8.16% | 5.62% | 3.87% | 1.40% | 0.33% | 32,590 |
-| BNB | 9.61% | 6.70% | 4.64% | 1.55% | 0.34% | 32,337 |
-| DOGE | 9.45% | 6.60% | 4.59% | 1.63% | 0.36% | 32,374 |
-| ETH | 8.68% | 5.90% | 3.89% | 1.48% | 0.55% | 32,583 |
-| HYPE | 9.38% | 6.55% | 4.64% | 1.52% | 0.22% | 29,242 |
-| SOL | 9.34% | 6.38% | 4.41% | 1.62% | 0.38% | 32,562 |
-| XRP | 9.45% | 6.63% | 4.46% | 1.57% | 0.39% | 32,536 |
+| **all** | 9.16% | 6.34% | 4.35% | 1.53% | 0.35% | 226,231 |
+| BTC | 8.16% | 5.62% | 3.86% | 1.40% | 0.33% | 32,878 |
+| BNB | 9.62% | 6.70% | 4.63% | 1.55% | 0.33% | 32,622 |
+| DOGE | 9.47% | 6.61% | 4.60% | 1.63% | 0.36% | 32,661 |
+| ETH | 8.68% | 5.90% | 3.89% | 1.47% | 0.53% | 32,871 |
+| HYPE | 9.37% | 6.54% | 4.64% | 1.51% | 0.23% | 29,526 |
+| SOL | 9.34% | 6.38% | 4.41% | 1.62% | 0.38% | 32,850 |
+| XRP | 9.46% | 6.65% | 4.46% | 1.58% | 0.39% | 32,823 |
 
 ## By price basis — all assets
 
 | threshold | mid | best bid | trade |
 | --- | ---: | ---: | ---: |
-| 90% | 9.15% | 8.20% | 7.35% |
+| 90% | 9.16% | 8.20% | 7.35% |
 | 93% | 6.34% | 5.46% | 5.26% |
-| 95% | 4.35% | 3.59% | 3.98% |
-| 98% | 1.54% | 1.14% | 2.01% |
-| 99% | 0.35% | 0.57% | 1.29% |
+| 95% | 4.35% | 3.59% | 3.97% |
+| 98% | 1.53% | 1.14% | 2.00% |
+| 99% | 0.35% | 0.57% | 1.28% |
 
 ## Over time
 
@@ -92,4 +92,4 @@ Inputs per day: best_bid_ask (unthrottled top of book), last_trade_price and mar
 
 ## Data and license
 
-Market data: [outcometick](https://outcometick.com?utm_source=github&utm_medium=readme&utm_campaign=reversal-stats) — tick-level Polymarket and Predict.fun crypto Up/Down archives (order books, trades, settlement feeds), free sample days, and a hosted backtester. Results and rounds: CC BY 4.0, attribution "outcometick". Code: MIT.
+Market data: [outcometick](https://outcometick.com?utm_source=github&utm_medium=readme&utm_campaign=reversal-stats) — tick-level Polymarket, Predict.fun and Kalshi crypto Up/Down archives (order books, trades, settlement feeds), free sample days, and a hosted backtester. Results and rounds: CC BY 4.0, attribution "outcometick". Code: MIT.
