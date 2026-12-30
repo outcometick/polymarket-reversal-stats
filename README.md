@@ -4,17 +4,17 @@
 
 In Polymarket's 5-minute crypto Up/Down markets, once one side's price first reaches 90%, 93%, 95%, 98% or 99%, how often does that side still lose at the close? This repository answers that from tick-level order-book data and **updates itself every day**.
 
-**Coverage:** 2026-09-02 → 2026-12-27 (UTC), 117 days, 235,626 settled 5-minute markets across BTC, BNB, DOGE, ETH, HYPE, SOL, XRP. Last updated 2026-12-27.
+**Coverage:** 2026-09-02 → 2026-12-28 (UTC), 118 days, 237,642 settled 5-minute markets across BTC, BNB, DOGE, ETH, HYPE, SOL, XRP. Last updated 2026-12-28.
 
 ## Headline — all assets, mid price
 
 | favourite first reached | rounds that got there | favourite lost | reversal rate | 95% interval | avg price at trigger | win rate − price |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 90% | 233,352 | 21,385 | 9.16% | 9.05% – 9.28% | 0.9028 | 0.55 pp |
-| 93% | 232,267 | 14,740 | 6.35% | 6.25% – 6.45% | 0.9317 | 0.48 pp |
-| 95% | 230,230 | 10,022 | 4.35% | 4.27% – 4.44% | 0.9514 | 0.51 pp |
-| 98% | 205,886 | 3,161 | 1.53% | 1.48% – 1.59% | 0.9809 | 0.38 pp |
-| 99% | 38,736 | 136 | 0.35% | 0.30% – 0.41% | 0.9936 | 0.28 pp |
+| 90% | 235,366 | 21,568 | 9.16% | 9.05% – 9.28% | 0.9028 | 0.55 pp |
+| 93% | 234,275 | 14,875 | 6.35% | 6.25% – 6.45% | 0.9317 | 0.48 pp |
+| 95% | 232,233 | 10,116 | 4.36% | 4.27% – 4.44% | 0.9514 | 0.51 pp |
+| 98% | 207,805 | 3,188 | 1.53% | 1.48% – 1.59% | 0.9809 | 0.37 pp |
+| 99% | 40,373 | 140 | 0.35% | 0.29% – 0.41% | 0.9936 | 0.29 pp |
 
 ![realised vs implied reversal rate](charts/calibration.svg)
 
@@ -24,14 +24,14 @@ In Polymarket's 5-minute crypto Up/Down markets, once one side's price first rea
 
 | asset | 90% | 93% | 95% | 98% | 99% | rounds at 95% |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **all** | 9.16% | 6.35% | 4.35% | 1.53% | 0.35% | 230,230 |
-| BTC | 8.19% | 5.63% | 3.88% | 1.42% | 0.33% | 33,454 |
-| BNB | 9.65% | 6.72% | 4.63% | 1.54% | 0.36% | 33,184 |
-| DOGE | 9.44% | 6.59% | 4.58% | 1.62% | 0.35% | 33,231 |
-| ETH | 8.69% | 5.92% | 3.89% | 1.48% | 0.48% | 33,447 |
-| HYPE | 9.34% | 6.53% | 4.63% | 1.49% | 0.25% | 30,096 |
-| SOL | 9.33% | 6.39% | 4.41% | 1.60% | 0.35% | 33,425 |
-| XRP | 9.51% | 6.66% | 4.48% | 1.59% | 0.40% | 33,393 |
+| **all** | 9.16% | 6.35% | 4.36% | 1.53% | 0.35% | 232,233 |
+| BTC | 8.18% | 5.64% | 3.88% | 1.43% | 0.31% | 33,742 |
+| BNB | 9.64% | 6.71% | 4.63% | 1.54% | 0.34% | 33,470 |
+| DOGE | 9.46% | 6.62% | 4.59% | 1.63% | 0.35% | 33,517 |
+| ETH | 8.68% | 5.91% | 3.89% | 1.47% | 0.47% | 33,734 |
+| HYPE | 9.33% | 6.51% | 4.62% | 1.48% | 0.24% | 30,378 |
+| SOL | 9.34% | 6.39% | 4.42% | 1.61% | 0.37% | 33,711 |
+| XRP | 9.52% | 6.67% | 4.50% | 1.58% | 0.40% | 33,681 |
 
 ## By price basis — all assets
 
@@ -39,7 +39,7 @@ In Polymarket's 5-minute crypto Up/Down markets, once one side's price first rea
 | --- | ---: | ---: | ---: |
 | 90% | 9.16% | 8.21% | 7.35% |
 | 93% | 6.35% | 5.46% | 5.26% |
-| 95% | 4.35% | 3.59% | 3.97% |
+| 95% | 4.36% | 3.59% | 3.98% |
 | 98% | 1.53% | 1.14% | 2.00% |
 | 99% | 0.35% | 0.57% | 1.28% |
 
